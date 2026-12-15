@@ -1,4 +1,4 @@
-# CrashSense AI
+# CrashSense
 ### Advanced Accident Severity Prediction & Emergency Response Intelligence
 
 **Day 34 | Daily Data Science & DSA Challenge**
